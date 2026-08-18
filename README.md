@@ -2,7 +2,7 @@
 
 ## Design docs
 
-- [Tree-sitter Codebase Index in a Local Knowledge Graph](docs/design/treesitter-codebase-index.md) —
-  Rust workspace (`ckg`) that parses a repo with tree-sitter and stores symbols and their
-  relationships as a local property graph, with a deferred JavaScript/MCP surface for the
-  pi coding agent.
+- [Cross-Repo Service Graph from Tree-sitter Indexing](docs/design/treesitter-codebase-index.md) —
+  Rust workspace (`ckg`) that indexes multiple repositories into one local knowledge graph, matching
+  outgoing HTTP calls in one repo to the route handlers that serve them in another. Git-worktree aware
+  via per-worktree overlay databases, with a deferred JavaScript/MCP surface for the pi coding agent.
